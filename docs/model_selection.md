@@ -1,6 +1,6 @@
 # Model-selection sheet (Lab 1a)
 
-Team: ____________  Date: ____________
+Team: Ahmed Osama  Date: ____________
 
 Send the four messages in `data/lab1a_messages.txt` to each model. Fill one row per model.
 
